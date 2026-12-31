@@ -28,7 +28,7 @@
 	</scm>
 	<properties>
 		<java.version>25</java.version>
-		<testcontainers.version>1.20.1</testcontainers.version>
+		<testcontainers.version>2.0.5</testcontainers.version>
 		<!-- Override Mockito to 5.16.0+ for Java 25 compatibility (Spring Boot 3.4.x ships 5.14.x) -->
 		<mockito.version>5.16.0</mockito.version>
 		<sonar.organization>scampoloni</sonar.organization>
